@@ -1,0 +1,107 @@
+What is “version control”, and why should you care? Version control is a system that records changes
+ to a file or set of files over time so that you can recall specific versions later.
+git version control system
+stgae 1 : working directory --> current files 
+stage 2 : staging  --> sigle files add
+stage 3 : local repo   --> commit 
+stage 4 : remote repo  --> push
+git config --list
+…or create a new repository on the command line
+git init
+	This creates a new subdirectory named .git that contains all of your necessary repository files
+git add README.md
+	To begin tracking the README file, you can run this:
+git commit -m "first commit"
+git branch -M main
+git branch -d main
+git remote add origin https://github.com/sriaknth123/python-programs-exampls.git
+git push -u origin main
+
+or push an existing repository from the command line
+
+git remote add origin https://github.com/sriaknth123/python-programs-exampls.git Add a remote repo
+git branch -M main
+git push -u origin main
+git config --global user.email "you@example.com"
+git config --global user.name "Your Name"
+git push --set-upstream origin master
+git init <directory> 
+git push origin main1
+git push origin main1:master
+git branch -a ,-r 
+git branch <new-branch>
+git checkout <branch>
+git checkout -b <newbranch>
+git branch -d <branch>
+git branch -D <branch>
+git checkout b
+git merge a
+git reset
+git diff
+git log
+git diff commit1_ID commit2_ID
+git stash
+git stash save "comment"
+git stash -p
+git remote
+git remote remove <alias>
+git remote rename <old> <new>
+git fetch <alias>
+
+
+Run the Command to View Global Configuration
+	git config --global --list
+
+Add files to the staging area
+	git add 
+	git add . add all
+	git add -A   Stage all repository changes
+	git add -u   Stage modified and deleted tracked files
+
+
+Commit your changes
+	git commit -m "Initial commit"
+	git add stages changes.
+	git commit saves them locally.
+	Neither command uploads files to GitHub.
+
+Create a repository on GitHub
+	Open GitHub.
+	Sign in.
+	Click New repository.
+	Enter a repository name, such as myproject.
+	Choose Public or Private.
+	For this example, do not initialize the repository with a README, .gitignore, or license.
+	Click Create repository.
+
+Connect local Git to GitHub
+	git remote add origin https://github.com/sriaknth123/sri_project1_git1.git
+
+	git remote 	    Manage remote repositories
+	add	Add         a remote connection
+	origin   	    Conventional name for the remote
+	URL	            Address of your GitHub repository
+
+	Verify:
+	git remote -v
+
+
+Set the branch name
+	git branch -M main
+
+Push your commits to GitHub
+	git push	Upload local commits
+	-u	Set the upstream tracking branch
+	origin	Remote repository
+	main	Branch being pushed
+
+Create a new branch from main
+	First, ensure your local main is updated:
+	git switch main
+	git pull origin main
+	Create a feature branch:
+	git switch -c feature1
+	git switch changes branches.
+	-c creates a new branch and switches to it.
+	feature1 is your new branch.
+
